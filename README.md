@@ -7,7 +7,7 @@
 
 ## GitHub Repository
 
-Repository link: [Paste your GitHub repository link here]
+Repository link: [https://github.com/GID-FRIK/dcit201-assignment2-php-22446741]
 
 ## Project Structure
 
